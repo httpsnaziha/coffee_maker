@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Maker</title>
+    <link rel="stylesheet" href="coffee.css">
+    <script src="coffee.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>⊹₊˚‧︵‿₊୨ Coffee Maker ୧₊‿︵‧˚₊⊹</h1>
+    </header>
+    <main class="app">
+        <section class="choice_panel">
+            <form class="coffee_choice">
+                <h2 class="choice_label">─── Drink ───</h2>
+                <label>
+                    <input type="radio" name="coffee_type" value="espresso" checked> Espresso
+                </label>
+                <label>
+                    <input type="radio" name="coffee_type" value="matcha"> Matcha
+                </label>
+                <label>
+                    <input type="radio" name="coffee_type" value="chai"> Chai
+                </label>
+                <label>
+                    <input type="radio" name="coffee_type" value="latte"> Latte
+                </label>
+                <label>
+                    <input type="radio" name="coffee_type" value="capuccino"> Capuccino
+                </label>
+            </form>
+            <form class="coffee_size">
+                <h2 class="choice_label">─── Size ───</h2>
+                <label>
+                    <input type="radio" name="coffee_size" value="small"> Small
+                </label>
+                <label>
+                    <input type="radio" name="coffee_size" value="medium" checked> Medium
+                </label>
+                <label>
+                    <input type="radio" name="coffee_size" value="large"> Large
+                </label>
+            </form>
+            <form class="coffee_extra">
+                <h2 class="choice_label">─── Extra ───</h2>
+                <label>
+                    <input type="checkbox" name="coffee_extra" value="boba"> Boba
+                </label>
+                <label>
+                    <input type="checkbox" name="coffee_extra" value="ice"> Ice
+                </label>
+                <label>
+                    <input type="checkbox" name="coffee_extra" value="strawberry"> Strawberries
+                </label>
+            </form>
+        </section>
+        <section class="visual">
+            <div class="cup" id="cup">
+                <div class="cup_fill" id="cup_fill"></div>
+                <div class="cup_shine"></div>
+                <div class="boba" id="boba1" style="right:20px"></div>
+                <div class="boba" id="boba2" style="right:70px"></div>
+                <div class="boba" id="boba3" style="right:120px" ></div>
+                <div class="boba" id="boba4" style="left:20px"></div>
+                <div class="boba" id="boba5" style="left:70px"></div>
+
+                <div class="ice" id="ice" style="right:50px"></div>
+                <div class="ice" id="ice" style="right:200px"></div>
+                <div class="ice" id="ice" style="right:150px"></div>
+              
+                <div class="strawberry" id="strawberry1" style="right:20px"></div>
+                <div class="strawberry" id="strawberry2" style="right:70px"></div>
+                <div class="strawberry" id="strawberry3" style="right:120px"></div>
+                <div class="strawberry" id="strawberry4" style="right:200px"></div>
+            </div>
+        </section>
+        <section class="price_panel" id="price_receipt"></section>
+    </main>
+</body>
+</html>
